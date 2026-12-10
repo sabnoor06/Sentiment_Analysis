@@ -1,0 +1,29 @@
+# Python environments and cache files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated data and model files
+data/audio/*
+data/results/*
+data/transcripts/*
+!data/transcripts/sample_call_*.json
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
